@@ -1,0 +1,25 @@
+# Local interpreter, native dependencies and generated output
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+output/
+research/
+pigment_raster
+libpigment_packbits.dylib
+*.app/
+dist/
+build/
+*.escp2
+*.prn
+*.pgm
+*.log
+.env
+.env.*
+*.pem
+*.p12
+*.key
+# PDFs and screenshots are intentionally excluded except curated examples.
+*.pdf
+!examples/demo-labels.pdf

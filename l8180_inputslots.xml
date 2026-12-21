@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!-- GPL-2.0-or-later. PP payloads captured offline from Epson L8180 driver 13.50.
+     See docs/FEEDERS.md; physical feeding remains untested. -->
+<gutenprint xmlns="http://gimp-print.sourceforge.net/xsd/gp.xsd-1.0">
+ <escp2InputSlots name="l8180">
+  <slot name="Auto" text="Auto Select">
+   <InitSequence>PP\003\000\000\001\377</InitSequence>
+  </slot>
+  <slot name="Cassette1" text="Cassette 1">
+   <InitSequence>PP\003\000\000\001\001</InitSequence>
+  </slot>
+  <slot name="Cassette2" text="Cassette 2">
+   <InitSequence>PP\003\000\000\001\002</InitSequence>
+  </slot>
+  <slot name="Rear" text="Rear Paper Feeder">
+   <InitSequence>PP\003\000\000\001\000</InitSequence>
+  </slot>
+  <slot name="RearSlot" text="Rear Paper Feed Slot">
+   <InitSequence>PP\003\000\000\002\000</InitSequence>
+  </slot>
+ </escp2InputSlots>
+</gutenprint>

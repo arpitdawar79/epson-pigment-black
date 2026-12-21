@@ -1,0 +1,23 @@
+name: macOS build and tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build dependencies
+        run: brew install python@3.14 autoconf automake libtool gettext glib pkgconf
+      - name: Build app from source
+        run: ./setup.sh "$RUNNER_TEMP/Pigment.app"
+      - name: Test without connecting to a printer
+        run: |
+          source venv/bin/activate
+          python -m unittest -q test_audit test_batch test_print_controls test_studio
+      - name: Verify app signing
+        run: codesign --verify --deep --strict "$RUNNER_TEMP/Pigment.app"

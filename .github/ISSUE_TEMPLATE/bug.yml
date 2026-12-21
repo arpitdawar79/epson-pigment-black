@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a rendering, application or printing problem.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pigment version and macOS version/architecture
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Printer model and firmware (if applicable)
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include paper, feeder, margin mode, quality and expected vs actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted diagnostics
+      description: Remove private artwork, filenames, IP addresses and session URLs. Use the included demo PDF where possible.
